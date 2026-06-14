@@ -71,6 +71,16 @@ def downgrade():
 
     Creates `db/migrations/<timestamp>_create_spaceships.py` from the default template.
 
+    **Autogenerate from your models**
+
+    ```bash
+    pelican generate add_users --models myapp.models
+    ```
+
+    Diffs your SQLAlchemy models against the live database and generates the migration body automatically. Detects added/dropped tables, column changes, indexes, and foreign keys. Review the output before running `pelican up`.
+
+    > **Note:** FK changes are not supported on SQLite and must be written manually.
+
     **Apply migrations**
 
     ```bash
