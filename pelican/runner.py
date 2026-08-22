@@ -38,7 +38,7 @@ def _build_compiler(engine: Engine) -> DialectCompiler:
 class _SchemaMigration(SQLModel, table=True):
     __tablename__ = "pelican_migration"
 
-    version: int = Field(primary_key=True)
+    version: int = Field(primary_key=True, sa_type=BigInteger)
     applied_at: datetime = Field(default_factory=datetime.now, nullable=False)
 
 
