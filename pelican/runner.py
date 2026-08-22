@@ -3,7 +3,7 @@ from datetime import datetime
 from collections.abc import Iterator, Iterable
 from typing import TYPE_CHECKING
 
-from sqlalchemy import inspect, create_engine, MetaData
+from sqlalchemy import inspect, create_engine, MetaData, BigInteger
 from sqlalchemy.engine import Engine
 from sqlalchemy.sql import Executable, DDLElement
 from sqlalchemy.sql.elements import TextClause
